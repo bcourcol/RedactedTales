@@ -1,8 +1,10 @@
+---
+title: Matériel
+---
 Le matériel est souvent nécessaire au travail de l’agent. Il peut s’agir d’armes, ordinateurs, appareils photo, micros, explosifs, kit de crochetage, documents d’identité, etc… tout ce qui peut être utilisé pour réaliser une action. 
-
 # Matériel et risques
 
-Le matériel peut entrer en compte de deux manière différente lors des [[2.2. Risques|risques]] :
+Le matériel peut entrer en compte de deux manière différente lors des [[02-risques|risques]] :
 - **Matériel nécessaire** : matériel nécessaire pour entreprendre un risque. L’agent doit posséder une arme pour tirer, un appareil photo pour prendre une photo, etc. **Le matériel nécessaire n'apporte pas d'avantage lors des risques.**
 - **Matériel de soutien** : matériel permettant d'effectuer plus efficacement une action. Par exemple, tabasser quelqu'un est plus facile avec un tonfa, ou de défoncer une porte avec un bélier. **Le matériel de soutien donne un avantage lors des risques associés.**
 
@@ -22,12 +24,13 @@ Certains matériels sont *sophistiqués* et nécessitent un entrainement particu
 
 Exemple de matériel sophistiqué : hélicoptère, lance-flammes, ordinateur (suivant la période), micros dissimulés... 
 
-Note : du matériel peut être *sophistiqué* et *de qualité*.
+>[!note]
+Du matériel peut être *sophistiqué* et *de qualité*, ou *sophistiqué* et *camelote*.
 
 #WIP : exemple
 # Caisse de matériel
 
-Une caisse de matériel est un objet de jeu qui représente une forme de ravitaillement. Si une agence ou un agent possède une caisse de matériel, il peut tenter de la transformer en un matériel de son choix. Il annonce le matériel recherché, puis le Narrateur fait un [[2.3. Tirages|tirage de fortune]] : c’est équivalent à poser la question « cette caisse contient-elle le matériel que je cherche ? ».
+Une caisse de matériel est un objet de jeu qui représente une forme de ravitaillement. Si une agence ou un agent possède une caisse de matériel, il peut tenter de la transformer en un matériel de son choix. Il annonce le matériel recherché, puis le Narrateur fait un [[03-tirages|tirage de fortune]] : c’est équivalent à poser la question « cette caisse contient-elle le matériel que je cherche ? ».
 
 - **Cœur** : la caisse contient le matériel demandé, en version _de qualité_. Le matériel est récupéré et la caisse disparaît.
 - **Carreau** : la caisse contient le matériel demandé. Le matériel est récupéré et la caisse disparaît.

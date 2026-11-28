@@ -1,4 +1,7 @@
-Cette annexe regroupe les substances, poisons et maladies pouvant affecter un agent, avec les [[3.4. Etats|états]] associés.
+---
+title: Liste de Substances
+---
+Cette annexe regroupe les substances, poisons et maladies pouvant affecter un agent, avec les [[06-etats|états]] associés.
 
 #WIP : harmoniser et faire la revue
 # Règles communes
@@ -7,7 +10,7 @@ Cette annexe regroupe les substances, poisons et maladies pouvant affecter un ag
 - **Durée** : sauf indication contraire, tous les effets durent une demi-journée. Pour les maladies, la durée est indiquée en jours.
 - **Effets secondaires** : Quand les effets secondaires s'estompent, l'agent fait un risque de violence. S'il échoue, il gagne les effets secondaires. 
 - **Intensité** : un état non soigné monte d'un cran par jour pour les poisons lents et les maladies. Un agent déjà « extrêmement » affligé qui subit un cran de plus est hors jeu ou meurt, à l'appréciation du Narrateur.
-- **Soins** : un médecin retire un état (20 $ via le système, 50 $ au marché noir). Un flacon de sérum antidote (20 $) neutralise un poison dont la colonne « Traitement » le mentionne.
+- **Soins** : un médecin retire un état. Un flacon de sérum antidote neutralise un poison dont la colonne « Traitement » le mentionne.
 
 # Drogues et médicaments
 

@@ -1,3 +1,6 @@
+---
+title: Liste de Matériel
+---
 # 1. Armes
 
 • **Pistolets et revolvers** :

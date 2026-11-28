@@ -1,6 +1,10 @@
-#WIP : compléter glossaire
+---
+title: Glossaire
+---
 
-Action d'espionnage : 
+
+
+#WIP : compléter glossaire
 
 Agent : 
 
@@ -23,3 +27,13 @@ Espion :
 Indic :  
 
 Narrateur : 
+
+Faiblesse :
+
+Réalisation :
+
+Addiction : 
+
+Etat : 
+
+Coût : 

@@ -1,3 +1,6 @@
+---
+title: Argent
+---
 L'argent est le nerf de la guerre, y compris de la guerre froide. Tout se monnaye : matériel, services, informations. Et si certaines agences dépensent sans compter, ce n'est pas le cas de tout le monde.
 
 # Le Coût
@@ -18,7 +21,8 @@ L'argent est le nerf de la guerre, y compris de la guerre froide. Tout se monnay
 | 9    | Coût prohibitif                              | Une cargaison d'armes, un véhicule de luxe                                                             |
 | 10   | Coût colossal                                | Avion, une exfiltration complète                                                                       |
 
-Note : cette échelle n'est pas linéaire, chaque échelon correspond environ au double, voire au triple, du précédent. Ainsi, ajouter ou retirer un échelon revient à doubler ou diviser le prix par deux (ou trois).
+>[!note]
+Cette échelle n'est pas linéaire, chaque échelon correspond environ au double, voire au triple, du précédent. Ainsi, ajouter ou retirer un échelon revient à doubler ou diviser le prix par deux (ou trois).
 
 # Modificateurs de coût
 
@@ -48,9 +52,11 @@ Pour ne pas avoir à tenir une comptabilité au centime près, chaque agent paye
 
 Le forfait journalier couvre tout ce qui est coût 0 : un agent n'a pas à payer individuellement ses trajets en bus, ses repas ordinaires ou son hébergement. Les dépenses sortant du cadre (un pot-de-vin, un achat de matériel) sont payées en plus.
 
-Note : un agent qui ne peut pas ou ne veut pas payer son forfait doit réduire son train de vie d'un cran. 
+>[!note]
+Un agent qui ne peut pas ou ne veut pas payer son forfait doit réduire son train de vie d'un cran. 
 
-Note : le train de vie d'un agent n'a que peu d'impact sur sa mission. Tout au plus, une chambre d'hôtel haut de gamme bénéficiera de quelques ajouts (coffre, service de conciergerie, porte sécurisée) par rapport à un hôtel plus abordable.
+>[!note]
+Le train de vie d'un agent n'a que peu d'impact sur sa mission. Tout au plus, une chambre d'hôtel haut de gamme bénéficiera de quelques ajouts (coffre, service de conciergerie, porte sécurisée) par rapport à un hôtel plus abordable.
 
 # Argent et antenne
 

@@ -1,6 +1,7 @@
-Le paquet de cartes peut être utilisé, en plus des risques, pour réaliser d'autres types de tirages aléatoires.
-
-Contrairement aux risques, les cartes tirées sont directement remises dans le paquet. 
+---
+title: Tirages
+---
+Le paquet de cartes peut être utilisé, en plus des [[02-risques|risques]], pour réaliser d'autres types de tirages aléatoires. Contrairement aux risques, les cartes tirées sont remises dans le paquet à l'issue du tirage. 
 
 # Pile ou face
 
@@ -20,7 +21,7 @@ Le _tirage de fortune_ est un tirage à quatre issues, utilisé pour déterminer
 Contrairement à un risque, un tirage de fortune ne coûte aucun jeton et ne bénéficie d’aucun avantage ni désavantage : seul le hasard décide. Le Narrateur est libre de l’utiliser dès qu’une situation repose sur la chance plutôt que sur l’habileté de l’agent, et d’adapter la signification de chaque famille au contexte.
 
 En particulier les tirages de fortune sont utilisés pour : 
-- des [[4.4. Services#Service risqué|services risqués]]
-- l'ouverture de [[4.3. Matériel#Caisse de matériel|Caisses de Matériel]]
+- des [[04-services#Service risqué|services risqués]]
+- l'ouverture de [[03-materiel#Caisse de matériel|Caisses de Matériel]]
 
 #WIP : exemple

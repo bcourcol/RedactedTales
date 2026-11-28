@@ -1,12 +1,12 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
-  pageTitleSuffix: ""
+  pageTitle: Redacted Tales
+  pageTitleSuffix: " | Redacted Tales"
   enableSPA: true
   enablePopovers: true
   analytics:
     provider: plausible
-  locale: en-US
+  locale: fr-FR
   baseUrl: redactedtales.github.io
   ignorePatterns:
     - private
@@ -216,9 +216,12 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
+      message: "Bastien Courcol · R̶e̶d̶a̶c̶t̶e̶d̶ ̶T̶a̶l̶e̶s "
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Licence CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr
+        Licence et droits: /license
+        Contribuer: /contribuer
+        GitHub: https://github.com/bcourcol/RedactedTales
     layout:
       position: footer
       priority: 50

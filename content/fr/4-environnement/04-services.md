@@ -1,6 +1,10 @@
-Un **service** est une prestation qu'un agent obtient d'un tiers pour régler un problème sans le régler lui-même : réparer une voiture, se procurer une arme, soigner une blessure, apprendre où habite quelqu'un, obtenir un faux passeport. Les services sont le prolongement concret des [[4.1. Antenne#Moyens|Moyens]] de l'antenne : une ressource _Soins_ est un médecin qui soigne, une ressource _Ateliers_ est un mécano qui répare. Ce chapitre explique comment on obtient un service, ce qu'il coûte, et comment transformer un contact de passage en indic recruté.
+---
+title: Services
+---
+Un **service** est une prestation qu'un agent obtient d'un tiers pour régler un problème sans le régler lui-même : réparer une voiture, se procurer une arme, soigner une blessure, apprendre où habite quelqu'un, obtenir un faux passeport. Les services sont le prolongement concret des [[01-antenne#Moyens|Moyens]] de l'antenne : une ressource _Soins_ est un médecin qui soigne, une ressource _Ateliers_ est un mécano qui répare. Ce chapitre explique comment on obtient un service, ce qu'il coûte, et comment transformer un contact de passage en indic recruté.
 
-**Note importante** : ce chapitre correspond plus à un guide général plus qu’à une règle stricte. Le Narrateur est libre de modifier les modalités des services à n’importe quel moment pour coller à son scénario. 
+>[!important]
+Ce chapitre correspond plus à un guide général plus qu’à une règle stricte. Le Narrateur est libre de modifier les modalités des services à n’importe quel moment pour coller à son scénario. 
 # Principes
 
 ## Trois sources de services
@@ -9,18 +13,16 @@ Un **service** est une prestation qu'un agent obtient d'un tiers pour régler un
 2. **Indic** : le service est ponctuel et se paie. Suivant si l'indic est recruté ou non, des modificateurs peuvent s'appliquer.
 3. **Service externe** : accessible à tous de manière légale, y compris par vous. Un hôpital vous soignera. Par contre, demander un service discret, ou urgent, nécessitera un risque d'influence. Un service complètement illégal ne sera pas rendu.
 
-Les **espions** ne vendent pas de services, hors scénario. On peut seulement obtenir d'eux des renseignements grâce à un risque d'Influence réussi.
-
+Les **espions** ne vendent officiellement pas de services, hors scénario. Ils peuvent parfois aider ou renseigner les agents sur un risque d'Influence réussi.
 ## Un service n'est pas un risque
 
-Demander à un indic un service de sa spécialité n'est pas un [[2.2. Risques|risque]] : l'agent paie, le service est rendu. Le Narrateur ne demande un tirage que dans deux cas :
+Demander à un indic un service de sa spécialité n'est pas un [[02-risques|risque]] : l'agent paie, le service est rendu. Le Narrateur ne demande un tirage que dans deux cas :
 
-- l'agent veut [[4.2. Argent|négocier le tarif]] (risque d'influence)
-- le service est risqué pour l'indic, et par extension, l'agent (tirage de fortune), voir plus bas
-
+- l'agent veut [[02-argent#Négociations|négocier le tarif]]
+- le service est [[#Service risqué|risqué]] pour l'indic, et par extension, l'agent (tirage de fortune), voir plus bas.
 ## Coût
 
-Le prix d'un service s'exprime en **coût** (voir [[4.2. Argent]]). Modificateurs, qui se cumulent :
+Le prix d'un service s'exprime en **coût** (voir [[02-argent]]). Modificateurs, qui se cumulent :
 
 | Situation                                                        | Modificateur |
 | ---------------------------------------------------------------- | ------------ |
@@ -43,7 +45,6 @@ Un indic peut tout de même rendre un service un coût au dessus de son plafond,
 | Initié                | 6               |
 | Vétéran               | 8               |
 | Maître espion         | 10              |
-
 ## Délai
 
 Chaque service prend du temps, selon sa taille :
@@ -54,14 +55,13 @@ Chaque service prend du temps, selon sa taille :
 
 ## Service risqué
 
-Quand un indic effectue un service risqué (filer une cible, intimider un commerçant, cambrioler un bureau), le Narrateur peut demander à l'agent d'effectuer un tirage de fortune. Ce tirage est généralement effectué au moment de la complétion du service, quand l'agent apprend le résultat.Service urgent (rendu au moment suivant au lieu du délai normal)Service urgent (rendu au moment suivant au lieu du délai normal)
+Quand un indic effectue un service risqué (filer une cible, intimider un commerçant, cambrioler un bureau), le Narrateur peut demander à l'agent d'effectuer un tirage de fortune. Ce tirage est généralement effectué au moment de la complétion du service, quand l'agent apprend le résultat.
 
-- **Coeur** : l'indic réussit avec brio, un jeton de confiance est rajouté au pot commun.
+- **Cœur** : l'indic réussit avec brio, un jeton de confiance est rajouté au pot commun.
 - **Carreau** : l'indic réussit.
 - **Trèfle** : l'indic échoue.
-- **Pique** : l'indic échoue et est arrêté. Un indic pris en flagrant délit peut remonter jusqu'à l'agent : c'est le prix du risque.
-- **Joker** : l'indic échoue et est tué.
-
+- **Pique** : l'indic échoue et a attiré l'attention des services de contre-espionnage. Une [[02-risques#Enquête de contre-espionnage|enquête de contre-espionnage]] est lancé à l'encontre de l'agent qui a commissionné l'indic.
+- **Joker** : l'indic échoue et est tué. Cela [[01-antenne#Diminuer l'antenne|diminue l'Antenne]]. Une [[02-risques#Enquête de contre-espionnage|enquête de contre-espionnage]] est lancé à l'encontre de l'agent qui a commissionné l'indic.
 # Les neuf catégories de services
 
 Sur la fiche d'antenne, les services sont regroupés en **neuf catégories**, trois par vertu. Chaque catégorie correspond à une spécialité d'indic. Elle contient plusieurs emplacements, occupés soit par un indic recruté, soit par une ressource interne de l'antenne (l'atelier du QG, le médecin de l'ambassade...), soit par un fournisseur de service externe, légal, identifié par l'antenne. Une catégorie vide signifie que l'antenne n'a pas ce service : l'agent doit s'adresser à un indic non recruté, au tarif normal.
@@ -98,9 +98,9 @@ Dans les tableaux ci-dessous, la colonne _Risqué_ indique les services qui peuv
 
 Il est possible de soigner un état grave ("très") ou extrême ("extrêmement") en utilisant un soin de coût moindre, qui fait simplement diminuer la gravité de l'état. 
 
-```
-**Red Velvet** convainc le Dr. Batan, urgentiste, de soigner l'équipe en échange d'un poste à l'étranger. Il est recruté : la case *Soins* de la fiche d'antenne s'allume. Plus tard, il prescrit à Mentaliste blessée un arrêt de travail qui justifie son absence au ministère.
-```
+>[!example]
+Red Velvet convainc un urgentiste de soigner l'équipe en échange d'un poste à l'étranger. Il est recruté : la case *Soins* de la fiche d'antenne est remplie. Plus tard, il prescrit à Mentaliste, blessée, un arrêt de travail qui justifie son absence au ministère.
+
 
 ## Auxiliaire de Terrain
 
@@ -130,9 +130,8 @@ Les tarifs de filature et de garde du corps sont par demi-journée et par jour.
 |Grosse réparation|Coût de l'objet −1|Long|non|
 |Modification discrète (double fond, plaques, cache)|4|Long|non|
 
-```
-**Sanglier** achète une 4L à la casse (coût 6). Le garage Farid lui compte 4 pour une petite réparation (coût 6 − 2). Javad est un mécano civil, plafond 5 : il peut aussi faire la grosse réparation (6 − 1 = 5), mais pas une modification qui dépasserait ce plafond.
-```
+>[!example]
+Sanglier achète une vieille 4L (coût 6). Un mécano lui compte un coût 4 pour une petite réparation (coût 6 − 2). Le mécano a un niveau d'expérience civil, plafond 5 : il peut aussi faire la grosse réparation (6 − 1 = 5), mais pas une modification qui dépasserait ce plafond.
 
 # Influence
 
@@ -158,7 +157,7 @@ Les tarifs de filature et de garde du corps sont par demi-journée et par jour.
 - Indic : Informateur
 - Service externe : aucun
 
-L'informateur ne vend que ce qu'il peut savoir : ses **connaissances** (voir [[3.5. PNJ]]). Le coût d'une information dépend de deux choses : la **cible** de l'information, qui donne le coût de base, et son niveau de **confidentialité**, qui le modifie.
+L'informateur ne vend que ce qu'il peut savoir, en règle général ce qui a trait à ses [[01-caracteristiques#Cercles|cercles]]. Le coût d'une information dépend de deux choses : la **cible** de l'information, qui donne le coût de base, et son niveau de **confidentialité**, qui le modifie.
 ### Cible
 | Cible | Coût de base |
 | ----- | ------------ |
@@ -184,9 +183,8 @@ Un coût final de 0 signifie que l'information est donnée en passant, sans frai
 
 - **Surveillance ciblée** : l'informateur observe un lieu ou une personne pendant une demi-journée et rend compte (coût 3 par demi-journée, Standard).
 
-```
-**Spectre** veut connaître le levier d'Elephant, maître espion (5), une information secrète (+2) : coût 7. Il lui faut un informateur vétéran au minimum. Pour savoir où Elephant déjeune (public), le coût tombe à 5.
-```
+>[!example]
+Spectre veut connaître le levier d'un maître espion (coût 5), une information secrète (+2) : coût 7. Il lui faut un informateur vétéran au minimum. Pour savoir où le maître espion déjeune (public), le coût tombe à 5.
 
 **Informations par un espion** : Il est possible d'obtenir d'un espion des informations grâce à un risque d'Influence réussi.
 

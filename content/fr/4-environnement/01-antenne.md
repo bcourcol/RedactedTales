@@ -1,3 +1,7 @@
+---
+title: Antenne
+---
+
 L'Antenne est un rouage essentiel de ~~Redacted Tales~~ et dispose de sa propre fiche. Il s'agit de la branche locale de l'Agence qui emploie les personnages, qu'ils contribuent à développer collectivement. 
 # Quartier Général
 
@@ -26,7 +30,7 @@ Cette section liste les différents types de **ressources** communes aux agents.
 - les **véhicules**
 ## Services
 
-Cette section liste les différents **services** auxquels l'antenne a accès. Voir [[4.4. Services]] pour plus de détails. 
+Cette section liste les différents **services** auxquels l'antenne a accès. Voir [[04-services]] pour plus de détails. 
 
 ## Contacts
 
@@ -41,14 +45,15 @@ Au cours d'une aventure, les agents peuvent rencontrer de nombreux personnages. 
 **Développer l'antenne** signifie lui ajouter un Moyen dans sa fiche. Développer l'antenne permet de gagner 1 jeton de confiance, sauf si l'agent qui ajoute la ressource a été déclaré traitre. 
 
 ```
-**Red Velvet** recontre le Dr. Batan et le convainc de soigner discrètement l’équipe en échange d’un poste à l’étranger. L’indic est **recruté**, donc la ressource _Soins_ est ajoutée à la fiche d’antenne. Un **jeton de confiance** est ajouté au pot commun.
+Red Velvet recontre un docteur et le convainc de soigner discrètement l’équipe en échange d’un poste à l’étranger. L’indic est recruté, son nom est ajouté dans la catégorie Soins de la fiche d’antenne. Un jeton de confiance est ajouté au pot commun.
 ```
 
 Note : recruter un indic le change simplement de catégorie de Moyen (il passe de Contact à Service) et ne permet pas en soi de gagner de jeton de Confiance.
 
 Si l’un des agents est déclaré **traître** par les autres, ses ajouts ne rapportent pas de Confiance.
 
-Note : les agents ne peuvent verser a posteriori d'argent personnel à la caisse noire pour gagner de la confiance. Par contre, quand ils reçoivent de l'argent, ils peuvent décider de le garder pour eux ou bien de le verser dans la caisse noire. 
+>[!note]
+>Les agents ne peuvent verser a posteriori d'argent personnel à la caisse noire pour gagner de la confiance. Par contre, quand ils reçoivent de l'argent, ils peuvent décider de le garder pour eux ou bien de le verser dans la caisse noire. 
 ## Diminuer l'antenne
 
 Diminuer l'antenne signifie supprimer un Moyen de sa fiche. Cela comprend deux cas de figures : la destruction et l'appropriation.
@@ -61,24 +66,26 @@ A chaque fois que l'antenne est diminuée, un jeton de confiance est retirée du
 - récupération de matériel, d'arme, de véhicule
 
 ```
-Le Directeur par intérim **Tati** autorise l’équipe à puiser dans la caisse noire. **L’Araignée** retire 2 250 $ pour acheter trois Glock au Libanais. L’argent passe de la fiche d’antenne à la fiche de l’Araignée, et **un jeton de confiance est retiré** du pot.
+Le Directeur de l'antenne autorise l’équipe à puiser dans la caisse noire. L’Araignée retire 2 250 $ pour acheter trois Glock au marché noir. L’argent passe de la fiche d’antenne à la fiche de l’Araignée, et un jeton de confiance est retiré du pot.
 
-Les caisses de matériel de la Grey Imports Limited sont déjà dans l’armurerie du QG. **La Flèche** prend un fusil de précision pour le garder sur lui. Le fusil quitte la fiche d’antenne pour la sienne : même cas, même coût.
+La Flèche prend un fusil de précision de l'armurerie du QG pour le garder sur lui. Le fusil quitte la fiche d’antenne pour la sienne : même cas, même coût.
 ```
 **Emprunt** : un véhicule ou du matériel peut être emprunté temporairement. Un jeton de confiance est dépensé à l'emprunt et est rendu à la restitution si la ressource reste utilisable (même si son état est dégradé). Afin de faciliter l'emprunt, la ressource empruntée reste inscrite sur la fiche d'antenne, mais le nom de l'agent est marqué dans la colonne "Lieu". L'agent ajoute la ressource sur sa fiche, en précisant "(emprunt)". 
 
 ```
-**La Flèche** a besoin d’une radio cryptée pour une planque. Elle la **prend dans l’armurerie** et dépense **un jeton de confiance**. Sur la fiche d’antenne, la radio reste listée, avec « La Flèche » dans la colonne _Lieu_. Sur sa fiche d’agent, elle écrit « radio cryptée (emprunt) ».
+La Flèche emprunte une radio cryptée pour une planque. Il la prend dans l’armurerie et dépense un jeton de confiance. Sur la fiche d’antenne, la radio reste listée, avec « La Flèche » dans la colonne Lieu. Sur sa fiche d’agent, il écrit « radio cryptée (emprunt) ».
 
-**Cas 1 :** elle la rend intacte. Le jeton revient dans le pot.  
-**Cas 2 :** elle la rend abîmée mais encore utilisable (antenne tordue, boîtier fendu). Le jeton revient aussi, car « l’état dégradé » ne compte pas.  
-**Cas 3 :** la radio est détruite pendant la mission. La ressource disparaît, c’est une destruction. Le jeton n'est pas rendu.
-**Cas 4 :** elle décide de la garder pour de bon. Elle l’approprie, sans coût supplémentaire de confiance, et le jeton déjà dépensé n’est pas rendu.
+- Cas 1 : il la rend intacte. Le jeton revient dans le pot.  
+- Cas 2 : il la rend abîmée mais encore utilisable (antenne tordue, boîtier fendu). Le jeton revient aussi, car « l’état dégradé » ne compte pas.  
+- Cas 3 : la radio est détruite pendant la mission. La ressource disparaît, c’est une destruction. Le jeton n'est pas rendu.
+- Cas 4 : il décide de la garder pour de bon. Il se l’approprie, sans coût supplémentaire de confiance, et le jeton déjà dépensé n’est pas rendu.
 ```
 
-Note : les emprunts sont à durée indéterminée. A n'importe quel moment, un agent peut s'approprier définitivement un emprunt sans coût de confiance supplémentaire.
+>[!note]
+>Les emprunts sont à durée indéterminée. A n'importe quel moment, un agent peut s'approprier définitivement un emprunt sans coût de confiance supplémentaire.
 
-Note : utiliser un Moyen autre qu'une Ressource ne signifie pas se l'approprier. Consulter une base de données, faire une réparation dans un atelier, parler à un contact ne nécessite pas de jeton de Confiance.
+>[!note]
+>Utiliser un Moyen autre qu'une Ressource ne signifie pas se l'approprier. Consulter une base de données, faire une réparation dans un atelier, parler à un contact ne nécessite pas de jeton de Confiance.
 ### Destruction
 
 Détruire un Moyen correspond à tous les autres cas de figure où ce dernier devient inutilisable pour l'Antenne. Cela comprend par exemple : 
@@ -86,15 +93,6 @@ Détruire un Moyen correspond à tous les autres cas de figure où ce dernier de
 - un contact qui meurt 
 - du matériel volé ou détruit
 - un base de donnée qui brûle
-
-```
-Plusieurs cas, chacun retirant **un jeton de confiance** :
-
-- **Planque démasquée.** Le Libanais apprend que la chambre Granit sert de planque au SDECE et la change de serrure. La ressource est supprimée de la fiche.
-- **Contact qui meurt.** Le Dr. Batan est abattu par la SAVAK. L’indic recruté disparaît de la fiche.
-- **Matériel perdu.** Les caisses de la Grey Imports Limited partent en fumée avec l’entrepôt.
-- **Indic qui arrête.** Ahmed, recruté comme chauffeur, refuse de continuer après la fusillade et part.
-```
 
 
  

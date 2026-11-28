@@ -1,7 +1,12 @@
+---
+title: Traits
+---
 Les traits servent à caractériser un agent au niveau des règles. Plus précisément, il permettent de faire le lien entre les spécificités d'un agent au niveau du roleplay et de leurs impacts dans le système de jeu. 
 
 Chaque agent possède de manière immuable 3 **traits** positifs et 3 traits négatifs à choisir au moment de la création du personnage. Un agent pourra gagner également des traits de types plus exotiques, des **réalisations** ou des **faiblesses**, au cours de sa carrière.
 
+>[!important]
+>Les PNJ ne possèdent pas de trait.
 # Traits classiques
 
 | Positif       | Négatif     | Type      | Description                                       |
@@ -33,7 +38,11 @@ Chaque agent possède de manière immuable 3 **traits** positifs et 3 traits né
 | Ambitieux     | Pantouflard | Autre     | Objectif personnel                                |
 | Technicien    | Archaïque   | Autre     | Utilisation de matériel adapté                    |
 | Débrouillard  | Rigide      | Autre     | Utilisation de matériel improvisé                 |
+>[!tip]
 Le type de trait est noté à titre indicatif, et correspond au type de risque dans lequel ce trait peut le plus souvent être employé.
+
+>[!example]
+Black Eye, agent de terrain, a pour traits positifs Bagarreur (corps à corps), Athlétique (prouesses physiques hors combat) et Précis (tir et jet), et pour traits négatifs Distrait (perception), Crédule (déceler la tromperie) et Impatient (actions longues ou planifiées). Elle est redoutable dans une bagarre et se fait facilement berner dans une filature de longue haleine.
 
 # Faiblesse
 
@@ -56,6 +65,9 @@ Une vieille blessure est à la fois un handicap et un signe distinctif. Le handi
 - Mains : maladroit
 - Yeux : distrait
 - Oreilles : lourdaud
+
+>[!example]
+Red Velvet, initiée, a une faiblesse : une vieille blessure à l'oreille. Elle équivaut au trait négatif Lourdaud (silence, discrétion) et, comme signe distinctif, à Bizarre (se fondre dans la foule), deux désavantages dans les risques de Secret.
 ## Défauts
 
 - Couard : si désavantages > avantages, 1 désavantage supplémentaire

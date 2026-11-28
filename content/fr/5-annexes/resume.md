@@ -1,4 +1,7 @@
-#Rules 
+---
+Title: Résumé des règles
+draft: true
+---
 # Actions d'espionnage
 
 Les actions d'espionnage entrent dans 3 catégories, qui ont chacune un jeton associé : 
@@ -30,7 +33,7 @@ Pour faire un risque de type violence, influence ou secret, un jeton corresponda
 | Matériel de soutien       |               |
 | Matériel de qualité       |               |
 | Jeton supplémentaire (+2) |               |
-Sur un risque antagoniste, i.e. où un PNJ s'oppose à l'agent, les niveaux de VIS sont comparés : Violence vs Violence et Influence vs Secret. La différence est ajouté aux avantages ou désavantages suivant qu'elle soit en faveur de l'agent ou du PNJ.
+Sur un risque antagoniste, i.e. où un PNJ s'oppose à l'agent, les niveaux de VIS sont comparés : Violence vs Violence et Influence vs Secret (et vice-versa). La différence est ajouté aux avantages ou désavantages suivant qu'elle soit en faveur de l'agent ou du PNJ.
 
 Le Narrateur peut ajouter des avantages/désavantages en fonction de la situation à sa discrétion.
 
