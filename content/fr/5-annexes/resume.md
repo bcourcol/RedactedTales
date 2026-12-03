@@ -1,11 +1,14 @@
 ---
 Title: Résumé des règles
 draft: true
+tags:
+  - quick-start
+  - agent
 ---
-# Actions d'espionnage
+# VIS
 
 Les actions d'espionnage entrent dans 3 catégories, qui ont chacune un jeton associé : 
-1. *Violence* : course, nage, saut, combat au corps à corps ou à distance, intimidation...
+1. *Violence* : course, nage, saut, combat au corps à corps ou à distance, intimidation physique...
 2. *Influence* : séduction et persuasion, fouille, perception, recherche...
 3. *Secret* : filature et surveillance, infiltration, dissimulation, bluff et mensonge...
 
@@ -15,7 +18,6 @@ Les jetons de *Confiance* peuvent s'utiliser à la place de n'importe quel autre
 - Un jeton est attribué chaque matin à un agent en fonction de son rôle
 - Un jeton peut être gagné en échange d'une demi-journée (matin, après-midi, soir)
 - Un jeton est gagné en cas de réussite critique sur un risque
-- Si un agent est *digne de confiance* (n'a pas utilisé de jeton de confiance sur la journée), il peut gagner un jeton de confiance à la fin de la journée sur un coin flip.
 # Risque
 
 Pour faire un risque de type violence, influence ou secret, un jeton correspondant est mis en jeu, sauf si le Narrateur demande à l'agent de faire le risque (risque réactionnel).

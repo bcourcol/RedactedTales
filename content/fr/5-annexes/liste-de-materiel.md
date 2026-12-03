@@ -1,5 +1,8 @@
 ---
 title: Liste de Matériel
+draft: true
+tags:
+  - narrator
 ---
 # 1. Armes
 

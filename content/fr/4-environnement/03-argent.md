@@ -1,11 +1,12 @@
 ---
-title: Argent
+title: 4.3 Argent
+tags:
+  - narrator
 ---
 L'argent est le nerf de la guerre, y compris de la guerre froide. Tout se monnaye : matériel, services, informations. Et si certaines agences dépensent sans compter, ce n'est pas le cas de tout le monde.
-
 # Le Coût
 
-Évidemment, les prix varient en fonction des lieux et des époques. Une unité de coût arbitraire, comprise entre 0 et 10, est donc utilisée ici afin de donner aux agents une idée des ordres de grandeur des prix. La valeur monétaire correspondante est déterminée par le Narrateur en accord avec sa campagne.
+Évidemment, les prix et les devises varient en fonction des lieux et des époques. Une unité de coût arbitraire, comprise entre 0 et 10, est donc utilisée ici afin de donner aux agents une idée des ordres de grandeur des prix. La valeur monétaire correspondante est déterminée par le Narrateur en accord avec sa campagne.
 
 | Coût | Description                                  | Exemple                                                                                                |
 | ---- | -------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
@@ -63,15 +64,24 @@ Le train de vie d'un agent n'a que peu d'impact sur sa mission. Tout au plus, un
 L'argent personnel d'un agent est distinct de la **caisse noire** de l'antenne, contrôlée par le directeur. Un agent qui reçoit de l'argent en cours d'aventure peut le garder pour lui ou le verser dans la caisse noire (pour regagner de la confiance). En revanche, il ne peut pas verser d'argent personnel dans la caisse noire pour gagner de la confiance.
 # Négociations
 
-Si un agent essaye d'acquérir un bien ou un service à un prix inférieur à celui demandé/pratiqué, un **risque antagoniste d'influence** doit être effectué. De la même manière, en cas de risque d'influence, l'agent peut parfois proposer de l'argent pour gagner des avantages. 
+Tout risque antagoniste d'Influence faisant intervenir de l'argent est soumis à négociation. Cela comprend notamment : 
+- la négociation de réduction sur le prix des [[05-services|services]]
+- le [[02-caracteristiques#Les types de recrutement|recrutement libre]] des indics
+
+Des modificateurs s'appliquent alors en fonction de l'écart entre le prix proposé et le prix de référence : 
 
 | Proposition                                  | Modificateur   |
 | -------------------------------------------- | -------------- |
-| Même tranche de coût, mais inférieur au prix | 1 désavantage  |
+| Même tranche de coût, mais inférieur au prix | 0 désavantage  |
 | -1 coût                                      | 3 désavantages |
 | Même tranche de coût, mais supérieur au prix | 1 avantage     |
 | +1 coût                                      | 3 avantages    |
-
 Le Narrateur peut toujours refuser le risque d'influence s'il considère que la partie adverse n'a aucune chance d'accepter une offre. 
 
-#WIP : exemple
+>[!example]
+>Spectre souhaite acheter un pistolet (coût 5) de qualité (+1) au marché noir (+1) à un contrebandier qu'il n'a pas recruté. Le coût final (7), correspond à 800\$, qu'il n'a pas. Il essaye de négocier 400\$, soit un coût de 6. Il doit donc réussir un risque d'influence avec 3 désavantages.  
+>
+>Spectre possède 5 jetons d'influence, contre les 4 de secret de son indic (1 avantage). Il invoque également son trait *roublard* (1 avantage), et paye un jeton supplémentaire (2 avantages). 
+>
+>T = -3 + 1 + 1 +2 = +1 Le seul à atteindre est donc 9 - T = 8. Spectre tire un 10, le contrebandier accepte la ristourne. 
+

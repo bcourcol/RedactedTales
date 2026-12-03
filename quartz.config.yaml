@@ -149,6 +149,9 @@ plugins:
     layout:
       position: left
       priority: 50
+    options:
+      title: "Règles"
+      rootFolder: "fr" # Chemin ou slug du dossier à traiter comme racine
   - source: "@quartz-community/graph"
     enabled: true
     layout:
@@ -205,6 +208,7 @@ plugins:
       position: beforeBody
       priority: 5
       condition: not-index
+      rootName: "Home/fr"
   - source: "@quartz-community/comments"
     enabled: false
     options:
@@ -216,12 +220,12 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      message: "Bastien Courcol · R̶e̶d̶a̶c̶t̶e̶d̶ ̶T̶a̶l̶e̶s "
+      message: "Bastien Courcol · R̶e̶d̶a̶c̶t̶e̶d̶ ̶T̶a̶l̶e̶s v1.3"
       links:
-        Licence CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr
-        Licence et droits: /license
+        Licence et droits: /licence
         Contribuer: /contribuer
         GitHub: https://github.com/bcourcol/RedactedTales
+        Soutenir le projet: https://ko-fi.com/bastiencourcol
     layout:
       position: footer
       priority: 50

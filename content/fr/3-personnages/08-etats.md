@@ -1,15 +1,13 @@
 ---
-title: Etats
+title: 3.8 Etats
+tags:
+  - agent
+  - narrator
 ---
-Un Etat est toute modification temporaire de l'agent qui peut impacter ses [[02-risques|risques]] (entre autres). La plupart des états sont négatifs, par exemple : 
-- Blessure
-- Ivre/drogué
-- Descente
-- Mains liées
-- Fatigué
-#WIP MAJ cette liste
+Un Etat est toute modification temporaire de l'agent qui peut impacter ses [[02-risques|risques]] (entre autres), de manière positive ou négative.
 
-Certains états peuvent être "positifs", par exemple la prise de certains excitants. Certaines substances peuvent cumuler certains effets, positifs et négatifs. Une [[liste-de-substances|liste]] comprenant substances, poisons et maladies est disponible en annexe.
+>[!note]
+Certaines substances peuvent cumuler certains effets, positifs et négatifs. Une [[liste-de-substances|liste]] comprenant substances, poisons et maladies est disponible en annexe.
 
 >[!important]
 >Ces règles s'appliquent aux agents uniquement. Les PNJ peuvent être bien sûr soumis à des états, le Narrateur le prendra directement en compte le cas échéant dans les avantages/désavantages des risques antagonistes à sa discrétion.
@@ -18,7 +16,7 @@ Certains états peuvent être "positifs", par exemple la prise de certains excit
 
 ## Etats négatifs
 
-**Blessé** : si un agent est blessé, il écope d'un désavantage automatique sur tous les risques. Une blessure peut se soigner grâce à un médecin ou à un hôpital (1 j/blessure).
+**Blessé** : si un agent est blessé, il écope d'un désavantage automatique sur tous les risques. Une blessure peut se [[05-services#Soins|soigner]] grâce à un médecin ou à un service de soin.
 
 **Fatigué** : Affecte la Violence.
 - Un agent est fatigué s'il n'a pas dormi au moins une demi journée au cours des dernières 24h. La fatigue est cumulative par tranche de 24h. 
@@ -31,8 +29,6 @@ Certains états peuvent être "positifs", par exemple la prise de certains excit
 **Fébrile** : Affecte le Secret.
 - Dure typiquement une demi-journée
 - Terme générique pour décrire d'autres états similaires (i.e. ivre/drogué)
-
-#WIP : exemple
 ## Etats positifs
 
 **Galvanisé** : affecte la violence
@@ -45,28 +41,27 @@ Certains états peuvent être "positifs", par exemple la prise de certains excit
 
 **Impassible** : affecte le secret
 - Dure typiquement une demi-journée
-
-#WIP : exemple
 # Etats exotiques
 
 **Descente** : Affecte négativement tous les risques.
 - Un agent est en descente s'il n'a pas satisfait son addiction depuis 24h. La descente est cumulative par tranche de 24h. 
-- Un agent peut également être en descente après que les effets d'une drogue stimulante se sont estompés (par exemple des amphétamines), auquel cas la descente dure une demi-journée. 
 
 **Compromis** : Affecte négativement l'influence et le secret. Les deux manières principales d'être compromis sont : 
-- la découverte du mémento (1 cran) par un autre agent.
+- la découverte du mémento par un autre agent.
 - au cours d'une enquête de contre-espionnage.
 
 >[!warning]
-**Un agent reste compromis durant toute l'aventure !**
+Quand des informations sensibles sur un agent sont disséminées dans la nature, il n'y a pas de retour possible. Il n'est pas possible de perdre des crans de compromis durant l'aventure. 
 
-#WIP : autres états exotiques ? 
+**Inanimé** : L'agent est inconscient jusqu'au moment suivant, ou jusqu'au lendemain, à la discrétion du Narrateur. Il ne peut être réveillé plus tôt que par des soins. Cet état ne se cumule pas.
 # Intensité des états
 
 Il existe trois niveaux d'intensité pour chaque état. Les niveaux 2 et 3 sont caractérisés par les adverbes **très** et **extrêmement**. Par exemple : fatigué/très fatigué/extrêmement fatigué. 
 
 >[!failure]
-Si l'agent est dans un état négatif extrême, au prochain état négatif de même type, il meurt ou a minima devient hors jeu pour le reste de l'aventure (à l'appréciation du Narrateur). 
+Si l'agent est dans un état négatif extrême, au prochain état négatif de même type, il meurt ou a minima devient hors jeu pour le reste de l'aventure (à l'appréciation du Narrateur).
+>
+> Il s'agit de la seul mécanique de jeu (hors scénario) qui peut tuer un agent.
 
 Ainsi, un agent peut subir 3 blessures avant de mourir, ou peut rester 3 jours sans dormir. 
 

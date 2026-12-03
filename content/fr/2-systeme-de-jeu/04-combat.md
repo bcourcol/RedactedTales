@@ -1,5 +1,8 @@
 ---
-title: Combat
+title: 2.4 Combat
+tags:
+  - agent
+  - narrator
 ---
 Dans ~~Redacted Tales~~, les combats sont généralement courts et violents, commençant aussi vite qu'ils se concluent. 
 # Initiative
@@ -45,7 +48,7 @@ Le Narrateur décide de ce qui nécessite une action ou non. Afin de privilégie
 >[!example]
 Red Velvet (3 jetons de Violence après pari) tire sur un policier (2/1/1). Violence 3 contre 2 : +1, trait Précis : +1. T = +2, seuil 7. Elle tire un 5 : échec, le garde esquive le tir et dégaine.
 
-**PNJ contre Agent** : quand un PNJ attaque un agent, l'agent réalise un **risque passif de violence antagoniste**. Si le risque est réussi, l'agent est indemne. Si le risque est raté, le Narrateur décrit les conséquences. La conséquence usuelle est que l'agent est [[06-etats#Etats classiques|blessé]].
+**PNJ contre Agent** : quand un PNJ attaque un agent, l'agent réalise un **risque passif de violence antagoniste**. Si le risque est réussi, l'agent est indemne. Si le risque est raté, le Narrateur décrit les conséquences. La conséquence usuelle est que l'agent est [[08-etats#Etats classiques|blessé]].
 
 >[!example]
 Le policier tire à son tour : Red Velvet fait un risque passif de Violence, sans jeton. Violence 3 contre 2 : +1 avantage, seuil 8. Elle tire un 4 : échec. Le Narrateur décrit : elle est blessée au bras. Elle gagne un cran de blessure et aura un désavantage sur tous ses risques.

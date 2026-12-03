@@ -1,5 +1,7 @@
 ---
-title: Traits
+title: 3.6 Traits
+tags:
+  - agent
 ---
 Les traits servent à caractériser un agent au niveau des règles. Plus précisément, il permettent de faire le lien entre les spécificités d'un agent au niveau du roleplay et de leurs impacts dans le système de jeu. 
 
@@ -55,9 +57,10 @@ Types de faiblesse :
 
 ## Addiction 
 
-Une addiction donne un désavantage par tranche de 24h sans la satisfaire. Applicable sur tous les risques. Exemples d'addictions : alcool, drogue particulière, jeux d'argents, prostituées, cleptomanie...
+Une addiction donne un désavantage par tranche de 24h sans la satisfaire (état *descente*). Applicable sur tous les risques. Exemples d'addictions : alcool, drogue particulière, jeux d'argents, prostituées, cleptomanie...
 
-#WIP exemple
+>[!example]
+>La Teigne est alcoolique. Tous les soir, elle boit (devenant *fébrile* et *galvanisée*). Mais un jour, une course poursuite contrarie ses plans. Elle tombe alors en *descente* et écope d'un désavantage jusqu'à sa prochaine bouteille.
 ## Vieille blessure
 
 Une vieille blessure est à la fois un handicap et un signe distinctif. Le handicap est équivalent à un trait négatif donné en fonction de la localisation de la blessure (cf ci-dessous), et le signe distinctif donne un désavantage lors des risques de type secret équivalent au trait "bizarre". 
@@ -80,7 +83,8 @@ Red Velvet, initiée, a une faiblesse : une vieille blessure à l'oreille. Elle 
 - Malchanceux : les 2 sont considérés comme des échecs critiques
 - Hypersomniaque : ne gagne son jeton chaque matin que s'il réussit un pile ou face.
 
-#WIP exemple pour le défaut traumatisé
+>[!example]
+**Velvet Reverb** a pour défaut _Traumatisé_ (déclencheur : une cellule d'interrogatoire). Poursuivi dans un couloir d'un poste de police, il en franchit la porte. Pile ou face : carte **noire**, il est paralysé et ne peut prendre aucun risque ce moment-là.
 
 # Réalisations 
 

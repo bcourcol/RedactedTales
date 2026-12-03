@@ -1,6 +1,9 @@
 ---
 title: Créer un agent
 draft: true
+tags:
+  - quick-start
+  - agent
 ---
 Dans ~~Redacted Tales~~, vous endossez une identité fictive qu’il est important de bien cerner afin de pouvoir penser et réagir comme elle. L’incarnation est ce qui fait le sel d’un bon jeu de rôle, et une bonne incarnation commence par un bon personnage. Créer un bon personnage peut être long, et si le Narrateur (le maître du jeu) peut vous aider et finalisera ce processus avec vous, il est souvent utile d'y réfléchir en amont.
 

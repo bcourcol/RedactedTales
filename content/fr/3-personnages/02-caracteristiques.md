@@ -1,5 +1,8 @@
 ---
-title: Caractéristiques des personnages
+title: 3.2 Caractéristiques
+tags:
+  - agent
+  - narrator
 ---
 Cette section liste les différentes caractéristiques des personnages, que l'on retrouve sur leurs fiches. Les mécaniques qui n'ont pas leur propres sections sont également décrites ici.
 # Agent
@@ -12,16 +15,16 @@ Pour construire un agent pas à pas, de l'idée de départ à la fiche remplie, 
 | Élément                          | Description                                     | Effet principal                                         | Détail                                                                  |
 | -------------------------------- | ----------------------------------------------- | ------------------------------------------------------- | ----------------------------------------------------------------------- |
 | Identité                         | Nom, alias, âge, backstory, description, photo  | Ancre le roleplay                                       | [[#Identité]], voir plus bas                                            |
-| Expérience                       | Niveau de l'agent, de civil à maître espion     | Fixe le nombre maximal de jetons et de faiblesses       | [[02-experience\|Expérience]]                                           |
-| Rôle                             | Son métier d'espion au sein de l'agence         | Jeton quotidien, avantage, pouvoir                      | [[03-role\|Rôle]]                                                       |
-| Score de VIS                     | Jetons de Violence, Influence et Secret         | Permet de prendre des risques                           | [[01-vis\|VIS]], [[02-risques\|Risques]], [[02-experience\|Expérience]] |
+| Expérience                       | Niveau de l'agent, de civil à maître espion     | Fixe le nombre maximal de jetons et de faiblesses       | [[03-experience\|Expérience]]                                           |
+| Rôle                             | Son métier d'espion au sein de l'agence         | Jeton quotidien, avantage, pouvoir                      | [[04-role\|Rôle]]                                                       |
+| Score de VIS                     | Jetons de Violence, Influence et Secret         | Permet de prendre des risques                           | [[01-vis\|VIS]], [[02-risques\|Risques]], [[03-experience\|Expérience]] |
 | Nom de code                      | Son identifiant dans le monde du renseignement  | Avantage quand il s'applique                            | [[#Nom de code]], voir plus bas                                         |
-| Couverture                       | Son métier officiel                             | Avantage, accès à des lieux, source de jetons de Secret | [[04-couverture\|Couverture]]                                           |
-| Traits, faiblesses, réalisations | Ce qui caractérise l'agent au niveau des règles | Avantages et désavantages                               | [[05-traits\|Traits]]                                                   |
-| Faille et memento                | Son talon d'Achille et l'objet qui le symbolise | Point de pression pour ses ennemis                      | [[03-levier]]                                                           |
+| Couverture                       | Son métier officiel                             | Avantage, accès à des lieux, source de jetons de Secret | [[05-couverture\|Couverture]]                                           |
+| Traits, faiblesses, réalisations | Ce qui caractérise l'agent au niveau des règles | Avantages et désavantages                               | [[06-traits\|Traits]]                                                   |
+| Faille et memento                | Son talon d'Achille et l'objet qui le symbolise | Point de pression pour ses ennemis                      | [[07-levier]]                                                           |
 | Objectif personnel               | Une mission perso, confiée par le Narrateur     | Fait gagner une réalisation                             | [[#Objectif personnel]], voir plus bas                                  |
-| États                            | Blessures, fatigue, ivresse...                  | Avantages ou désavantages temporaires                   | [[06-etats\|Etats]]                                                     |
-| Matériel et train de vie         | Ce que l'agent possède et ce qu'il dépense      | Moyens d'action                                         | [[03-materiel\|Matériel]], [[02-argent\|Argent]]                        |
+| États                            | Blessures, fatigue, ivresse...                  | Avantages ou désavantages temporaires                   | [[08-etats\|Etats]]                                                     |
+| Matériel et train de vie         | Ce que l'agent possède et ce qu'il dépense      | Moyens d'action                                         | [[04-materiel\|Matériel]], [[03-argent\|Argent]]                        |
 ## Identité
 
 L'identité regroupe tout ce qui ne se traduit pas directement en règles mais donne corps à l'agent :
@@ -60,7 +63,7 @@ Exemples : identifier, assassiner, récupérer, localiser ou piéger une cible ;
 
 Un objectif se décompose en **sous-objectifs**, cochés au fur et à mesure de leur complétions. S'ils sont : 
 
-- **tous remplis** : l'objectif est accompli et l'agent gagne immédiatement sa [[05-traits#Réalisations|réalisation]] ;
+- **tous remplis** : l'objectif est accompli et l'agent gagne immédiatement sa [[06-traits#Réalisations|réalisation]] ;
 - **remplis pour moitié ou plus** à la fin de l'aventure : l'agent gagne aussi sa réalisation, on considère qu'il termine le travail entre deux aventures ;
 - **remplis pour moins de la moitié** : pas de réalisation. L'agent choisit de poursuivre le même objectif dans l'aventure suivante ou d'en changer et de repartir de zéro.
 
@@ -84,26 +87,25 @@ L’espion possède une fiche de personnage consultable par le Narrateur exclusi
 
 | Élément           | Description                                                                    | Effet principal                                                          | Détail                                                                  |
 | ----------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
-| Agence            | Agence qui emploie l'espion                                                    | Catégorise l'espion comme allié, rival ou ennemi. Influe sur les Cercles |                                                                         |
+| Agence            | Agence qui emploie l'espion                                                    | Catégorise l'espion comme allié, rival ou ennemi. Influe sur les Cercles | [[01-agence\|Agence]]                                                   |
 | Identité          | Nom, Nom de code, âge, backstory, description, photo…                          | Identifie le personnage                                                  |                                                                         |
 | Cercles           | Cercles sociaux fréquentés                                                     | Détermine les relations avec les autres PNJ                              | [[#Cercles]], voir plus bas                                             |
 | Lieu principal    | Domicile, lieu de travail, base d'opérations...                                | Lieu principal où peut être trouvé le PNJ                                |                                                                         |
-| Expérience        | Niveau du PNJ, de civil à maître espion                                        | Fixe le total de son score de VIS                                        | [[02-experience\|Expérience]]                                           |
-| Rôle              | Son métier d'espion au sein de son agence                                      | Étoffe le personnage                                                     | [[03-role\|Rôle]]                                                       |
-| Score de VIS      | Score fixe de Violence, Influence et Secret                                    | Utilisé lors des risques antagonistes                                    | [[01-vis\|VIS]], [[02-risques\|Risques]], [[02-experience\|Expérience]] |
-| Couverture        | Métier officiel de l'espion                                                    | Étoffe le personnage, influe sur ses Cercles                             | [[04-couverture\|Couverture]]                                           |
-| Faille et memento | Son talon d'Achille et l'objet qui le symbolise                                | Point de pression pour ses ennemis                                       | [[03-levier]]                                                           |
+| Expérience        | Niveau du PNJ, de civil à maître espion                                        | Fixe le total de son score de VIS                                        | [[03-experience\|Expérience]]                                           |
+| Rôle              | Son métier d'espion au sein de son agence                                      | Étoffe le personnage                                                     | [[04-role\|Rôle]]                                                       |
+| Score de VIS      | Score fixe de Violence, Influence et Secret                                    | Utilisé lors des risques antagonistes                                    | [[01-vis\|VIS]], [[02-risques\|Risques]], [[03-experience\|Expérience]] |
+| Couverture        | Métier officiel de l'espion                                                    | Étoffe le personnage, influe sur ses Cercles                             | [[05-couverture\|Couverture]]                                           |
+| Faille et memento | Son talon d'Achille et l'objet qui le symbolise                                | Point de pression pour ses ennemis                                       | [[07-levier]]                                                           |
 | Possessions       | Les possessions notables du PNJ, sur lui, parfois à son domicile ou son bureau | Butin potentiel                                                          |                                                                         |
 
 >[!note]
 >Le Narrateur est bien sûr libre de consigner tout autre élément pertinent dans la fiche d'un PNJ.
 
 >[!Note]
->Les agents peuvent inscrire les PNJ rencontrés sur la liste des [[01-antenne#Contacts|Contacts]] de la [[Fiche d'antenne v1.0.pdf|fiche d'antenne]]. Cette liste ne contient que les informations suivantes (si les agents les ont identifiées) : 
+>Les agents peuvent inscrire les PNJ rencontrés sur la liste des [[02-antenne#Contacts|Contacts]] de la [[content/fr/5-annexes/fiche-antenne.pdf|Fiche d'Antenne]]. Cette liste ne contient que les informations suivantes (si les agents les ont identifiées) : 
 >- Type de PNJ (espion ou indic)
 >- Nom ou nom de code
->- Lieu principal
->- Agence (pour les espions)
+>- Agence (pour les espions et indics déjà recrutés)
 >- Rôle
 
 ## Cercles
@@ -121,17 +123,24 @@ Comme l'espion, l'indic possède une fiche de personnage consultable par le Narr
 | Élément        | Description                                                                    | Effet principal                                                                      | Détail                                                                  |
 | -------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
 | Identité       | Nom, Nom de code, âge, backstory, description, photo…                          | Identifie le personnage                                                              |                                                                         |
+| Agence         | Agence adverse qui emploie l'indic le cas échéant.                             | Influe sur les Cercles de l'indic et rend son recrutement plus difficile             |                                                                         |
 | Cercles        | Cercles sociaux fréquentés                                                     | Détermine les relations avec les autres PNJ                                          | [[#Cercles]], voir plus haut                                            |
 | Lieu principal | Domicile, lieu de travail, base d'opérations...                                | Lieu principal où peut être trouvé le PNJ                                            |                                                                         |
-| Expérience     | Niveau du PNJ, de civil à maître espion                                        | Fixe le total de son score de VIS, le coût du recrutement et le plafond des services | [[02-experience\|Expérience]]                                           |
-| Rôle           | Sa spécialité liée au monde de l'espionnage                                    | Détermine le type de service fourni par le PNJ                                       | [[03-role\|Rôle]]                                                       |
-| Score de VIS   | Score fixe de Violence, Influence et Secret                                    | Utilisé lors des risques antagonistes                                                | [[01-vis\|VIS]], [[02-risques\|Risques]], [[02-experience\|Expérience]] |
-| Couverture     | Profession du PNJ                                                              | Étoffe le personnage, influe sur ses Cercles                                         | [[04-couverture\|Couverture]]                                           |
-| Levier         | Ce qu'il désire ou qui l'effraie                                               | Levier pour le recrutement                                                           | [[03-levier]]                                                           |
+| Expérience     | Niveau du PNJ, de civil à maître espion                                        | Fixe le total de son score de VIS, le coût du recrutement et le plafond des services | [[03-experience\|Expérience]], [[05-services\|Services]]                |
+| Rôle           | Sa spécialité liée au monde de l'espionnage                                    | Détermine le type de service fourni par le PNJ                                       | [[04-role\|Rôle]]                                                       |
+| Score de VIS   | Score fixe de Violence, Influence et Secret                                    | Utilisé lors des risques antagonistes                                                | [[01-vis\|VIS]], [[02-risques\|Risques]], [[03-experience\|Expérience]] |
+| Couverture     | Profession du PNJ                                                              | Étoffe le personnage, influe sur ses Cercles                                         | [[05-couverture\|Couverture]]                                           |
+| Levier         | Ce qu'il désire ou qui l'effraie                                               | Levier pour le recrutement                                                           | [[07-levier\|Levier]]                                                   |
 | Possessions    | Les possessions notables du PNJ, sur lui, parfois à son domicile ou son bureau | Butin potentiel                                                                      |                                                                         |
+## Indics déjà recrutés
+
+Certains indics peuvent avoir déjà été recrutés par une autre agence. Si c'est le cas, et même si l'agent n'est pas au courant, tous ses risques antagonistes liés à l'Influence (recrutement compris) subissent des désavantages en fonction des [[01-agence#Relations entre agences|relations]] entre les deux agences concernées : 
+- Alliées ou neutres : 1 désavantage
+- Rivales : 2 désavantages
+- Ennemies : 3 désavantages
 ## Recrutement
 
-Recruter des indics est une part essentielle du travail d'espion : c'est ce qui transforme une relation de passage en fournisseur durable de [[04-services|services]] pour l'antenne.
+Recruter des indics est une part essentielle du travail d'espion : c'est ce qui transforme une relation de passage en fournisseur durable de [[05-services|services]] pour l'antenne.
 
 >[!note]
 Sauf scénario, les **espions** ne sont pas recrutables, et les **silhouettes** non plus.
@@ -140,25 +149,27 @@ Sauf scénario, les **espions** ne sont pas recrutables, et les **silhouettes** 
 
 Trouver un indic dans un lieu nécessite un **[[02-risques|risque]] d'Influence** dans ce même lieu. Ce risque ne s'applique pas si l'agent cherche un contact dont il connaît déjà le nom ou l'adresse.
 
-### Les voies du recrutement
+### Les types de recrutement
 
-**1. Par le levier.** Le _levier_ est un désir profond ou un point faible de l'indic (promotion, drogue, bijoux, peur d'être dénoncé, introduction auprès d'un puissant...). Il ne peut pas être de l'argent. Exploiter le levier dispense du risque d'Influence, mais l'agent doit tenir sa promesse : un levier trompé fait de l'indic un ennemi.
+**1. Recrutement libre** : l'indic sait dans quoi il s'embarque, il faut juste le convaincre. L'agent propose de l'argent en fonction de son niveau d'[[03-experience#Indic|expérience]] puis fait un **risque antagoniste d'Influence**. Les règles des [[03-argent|négociations]] s'appliquent.
 
-**2. Par une contrepartie financière.** Sans levier, l'agent propose de l'argent (voir [[02-experience|la section Expérience]]) puis fait un **risque antagoniste d'Influence**. Les règles des [[02-argent|négociations]] s'appliquent.
+>[!note]
+>Exploiter la tentation d'un indic permet de le recruter de manière libre sans dépenser d'argent.
 
-**3. Par la pression ou la ruse.** Le Narrateur peut autoriser d'autres approches : l'intimidation (risque de Violence), ou le bluff (risque de Secret) quand l'indic ignore qu'il travaille pour une agence. Ces recrutements sont fragiles et peuvent avoir des répercussions imprévues.
+**2. Recrutement contraint** : par l'intimidation (risque de Violence), le chantage (risque d'Influence) ou le bluff (risque de Secret) quand l'indic ignore qu'il travaille pour une agence. Ces recrutements ne coûtent pas d'argent mais sont fragiles et peuvent avoir des répercussions imprévues. 
+
+>[!note]
+>Exploiter la faille d'un indic permet de le recruter de manière contrainte.
 
 >[!Example]
-Mentaliste cherche à recruter une serveuse pour surveiller le bâtiment face à son café, le QG d'un agence ennemie. Elle n'a aucun levier, la serveuse est méfiante (risque antagoniste) : c'est un échec cuisant, et elle connaît désormais son visage.
-
+Mentaliste cherche à recruter une serveuse pour surveiller le bâtiment face à son café, le QG d'un agence ennemie. Elle n'a aucun levier, la serveuse est méfiante : c'est un échec cuisant, et elle connaît désormais son visage.
 ### Conséquences
 
-- **Réussite** : l'indic est recruté et inscrit dans la catégorie de la fiche d'antenne qui correspond à sa spécialité. Cela développe l'antenne.
-- **Échec** : l'indic refuse. L'agent ne peut retenter qu'avec un nouvel angle (un levier découvert, une meilleure contrepartie) ou après une journée. Un échec critique ou une pression ratée peut pousser l'indic à parler.
-- **Se tenir à sa parole** : un indic recruté peut arrêter de travailler pour l'antenne si l'agent l'expose trop, ne tient pas ses promesses, ou si son levier est exploité par un ennemi. Si la case redevient vide, c'est une destruction de ressource : un jeton de confiance est retiré (voir [[01-antenne]]). Perdre un indic dans une case qui en compte encore un autre ne retire rien.
+- **Réussite** : l'indic est recruté et inscrit dans la catégorie de la fiche d'antenne qui correspond à son rôle. Cela [[02-antenne#Développer l'antenne|développe l'antenne]].
+- **Échec** : l'indic refuse. L'agent ne peut retenter qu'en changeant de type de recrutement ou après une journée. 
 
 >[!Example]
-Red Velvet convainc un médecin en exploitant son levier : un poste à l'étranger dans un mois. Aucun risque d'Influence, mais il réclame son billet d'avion et sa lettre d'embauche d'ici trois jours. Le docteur est recruté : il est ajouté à la catégorie Soins, +1 confiance. Si Red Velvet manque à sa parole, il s'arrête de les soigner, est supprimé de la catégorie et le jeton est retiré.
+Red Velvet convainc un médecin en exploitant sa tentation : un poste à l'étranger dans un mois. Aucun risque d'Influence, mais il réclame son billet d'avion et sa lettre d'embauche d'ici trois jours. Le docteur est recruté : il est ajouté à la catégorie Soins, +1 confiance. Si Red Velvet manque à sa parole, il s'arrête de les soigner, est supprimé de la catégorie et le jeton est retiré.
 # Silhouette
 
 Une silhouette a pour principale caractéristique de ne pas avoir de fiche de personnage. Mais il arrive que les agents s'attachent à l'un de ces figurants : le Narrateur peut alors le **promouvoir** en indic en lui inventant à la volée une profession, un rôle et un levier.

@@ -1,9 +1,7 @@
 ---
 title: Glossaire
+draft: true
 ---
-
-
-
 #WIP : compléter glossaire
 
 Agent : 

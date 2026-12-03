@@ -1,5 +1,7 @@
 ---
-title: Temps
+title: 2.5 Temps
+tags:
+  - narrator
 ---
 ~~Redacted Tales~~ est pensé pour des aventures pouvant durer quelques jours à quelques semaines. L'unité de temps naturelle est le *jour*. Chaque jour, les agents gagnent des jetons et effectuent des actions. 
 # Jour et moments
@@ -26,5 +28,3 @@ Au début de chaque moment, le Narrateur fait un tour de table pour demander aux
 
 >[!tip]
 >D'expérience, une journée dure entre 1 et 3h de temps réel pour un groupe de 4 agents. Une session peut être terminée en théorie n'importe quand, mais le moment naturel est entre deux journées. 
-
-#WIP : exemple

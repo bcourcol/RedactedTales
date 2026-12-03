@@ -14,10 +14,9 @@ Texte juridique complet : [creativecommons.org/licenses/by-nc-sa/4.0/legalcode.f
 - **Partager** : copier et redistribuer le contenu, sous tout format.
 - **Adapter** : remixer, transformer, traduire et enrichir le contenu (variantes de règles, hacks, traductions, aides de jeu).
 - **Jouer** : utiliser librement ces règles autour de votre table, entre amis ou en association, sans demander d'autorisation.
-
 ## Aux conditions suivantes
 
-- **Attribution** : vous devez citer l'auteur et le jeu (« Redated Tales, par Bastien Courcol »), fournir un lien vers la licence et indiquer si vous avez modifié le contenu. Vous ne devez pas suggérer que l'auteur soutient votre projet.
+- **Attribution** : vous devez citer l'auteur et le jeu (« Redacted Tales, par Bastien Courcol »), fournir un lien vers la licence et indiquer si vous avez modifié le contenu. Vous ne devez pas suggérer que l'auteur soutient votre projet.
 - **Pas d'utilisation commerciale** : vous ne pouvez pas utiliser ce contenu à des fins principalement commerciales (vente, publication payante, contenu monétisé).
 - **Partage dans les mêmes conditions** : si vous modifiez ou adaptez ce contenu, vous devez diffuser votre version sous la même licence (CC BY-NC-SA 4.0).
 

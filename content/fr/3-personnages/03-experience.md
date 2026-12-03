@@ -1,5 +1,8 @@
 ---
-title: Expérience
+title: 3.3 Expérience
+tags:
+  - agent
+  - narrator
 ---
 Les niveaux d'expérience traduisent l'ancienneté et l'aguerrissement des personnages. Ils sont au nombre de 6 : 
 1. **Civil** : Aucune formation d'espionnage
@@ -15,7 +18,7 @@ L'expérience est intimement liée aux [[01-vis|scores de VIS]].
 Le niveau _Retraité_ est spécifique aux agents et un peu à part : il représente un agent qui a passé son apogée, avec moins de jetons mais beaucoup de séquelles. C'est une sorte de mode difficile pour un joueur voulant vivre une dernière aventure avec son personnage.
 # Agent
 
-L'expérience détermine le **nombre maximal de [[01-vis|jetons]]** qu'il peut détenir et son **nombre de [[05-traits#Faiblesse|faiblesses]]**.
+L'expérience détermine le **nombre maximal de [[01-vis|jetons]]** qu'il peut détenir et son **nombre de [[06-traits#Faiblesse|faiblesses]]**.
 
 | Expérience    | Jetons max | Faiblesses |
 | ------------- | ---------- | ---------- |
@@ -26,14 +29,19 @@ L'expérience détermine le **nombre maximal de [[01-vis|jetons]]** qu'il peut d
 | Maître Espion | 16         | 3          |
 | Retraité      | 12         | 4          |
 
+>[!important]
+Le **plafond** de jetons dépend de l'expérience, mais leur **répartition** entre les trois types est libre. Un agent ne peut pas en détenir davantage que son plafond.
+
+>[!note]
+>Un agent commence une aventure avec tous ses jetons, sauf scénario. 
+
 Un agent commence généralement **novice**, sauf instruction contraire du Narrateur. Il gagne **un niveau d'expérience entre chaque aventure**. 
 
 >[!example]
 Pour sa première aventure, **Red Velvet** est novice : 10 jetons maximum, qu'elle répartit en 4 de Secret, 4 d'Influence et 2 de Violence. A la suivante, elle a gagné un niveau : initiée, elle monte à 12 jetons et gagne une faiblesse (une vieille blessure à l'oreille).
 
->[!important]
-Le **plafond** de jetons dépend de l'expérience, mais leur **répartition** entre les trois types est libre. Un agent ne peut pas en détenir davantage que son plafond.
-
+>[!note]
+>Quand un agent retraité termine une aventure, il ne peut plus être joué. Il est, réellement cette fois, retraité. Il est temps pour le joueur de se créer un nouvel agent.
 # Espion
 
 L'expérience détermine le nombre total de points de VIS de l'espion :
@@ -55,8 +63,8 @@ La répartition est faite à la création du PNJ par le Narrateur, en cohérence
 # Indic
 
 En plus de déterminer le score de VIS total (de la même manière que pour les espions, mais avec un point en moins), l'expérience d'un indic détermine également : 
-- le plafond de [[02-argent#Le Coût|coût]] des [[04-services|services]] qu'il peut rendre
-- le coût du [[01-caracteristiques#Recrutement|recrutement]] de l'indic
+- le plafond de [[03-argent#Le Coût|coût]] des [[05-services|services]] qu'il peut rendre
+- le coût du [[02-caracteristiques#Recrutement|recrutement]] de l'indic
 
 | Expérience    | VIS Total | Plafond de service (coût) | Recrutement (coût) |
 | ------------- | --------- | ------------------------- | ------------------ |
@@ -71,4 +79,4 @@ En plus de déterminer le score de VIS total (de la même manière que pour les 
 Une silhouette n'a pas d'expérience. 
 
 >[!important]
-Le score de VIS d'une silhouette déterminé par défaut : **Violence 1, Influence 1, Secret 1**. Une silhouette combattante (garde, policier, soldat...) a **Violence 2, Influence 1, Secret 1**.
+Le score de VIS d'une silhouette est déterminé par défaut : **Violence 1, Influence 1, Secret 1**. Une silhouette combattante (garde, policier, soldat...) a **Violence 2, Influence 1, Secret 1**.

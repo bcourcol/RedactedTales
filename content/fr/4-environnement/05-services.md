@@ -1,7 +1,10 @@
 ---
-title: Services
+title: 4.5 Services
+tags:
+  - agent
+  - narrator
 ---
-Un **service** est une prestation qu'un agent obtient d'un tiers pour régler un problème sans le régler lui-même : réparer une voiture, se procurer une arme, soigner une blessure, apprendre où habite quelqu'un, obtenir un faux passeport. Les services sont le prolongement concret des [[01-antenne#Moyens|Moyens]] de l'antenne : une ressource _Soins_ est un médecin qui soigne, une ressource _Ateliers_ est un mécano qui répare. Ce chapitre explique comment on obtient un service, ce qu'il coûte, et comment transformer un contact de passage en indic recruté.
+Un **service** est une prestation qu'un agent obtient d'un tiers pour régler un problème sans le régler lui-même : réparer une voiture, se procurer une arme, soigner une blessure, apprendre où habite quelqu'un, obtenir un faux passeport. Cette section explique comment on obtient un service, ce qu'il coûte, et comment transformer un contact de passage en indic recruté.
 
 >[!important]
 Ce chapitre correspond plus à un guide général plus qu’à une règle stricte. Le Narrateur est libre de modifier les modalités des services à n’importe quel moment pour coller à son scénario. 
@@ -18,11 +21,11 @@ Les **espions** ne vendent officiellement pas de services, hors scénario. Ils p
 
 Demander à un indic un service de sa spécialité n'est pas un [[02-risques|risque]] : l'agent paie, le service est rendu. Le Narrateur ne demande un tirage que dans deux cas :
 
-- l'agent veut [[02-argent#Négociations|négocier le tarif]]
+- l'agent veut [[03-argent#Négociations|négocier le tarif]]
 - le service est [[#Service risqué|risqué]] pour l'indic, et par extension, l'agent (tirage de fortune), voir plus bas.
 ## Coût
 
-Le prix d'un service s'exprime en **coût** (voir [[02-argent]]). Modificateurs, qui se cumulent :
+Le prix d'un service s'exprime en **coût** (voir [[03-argent]]). Modificateurs, qui se cumulent :
 
 | Situation                                                        | Modificateur |
 | ---------------------------------------------------------------- | ------------ |
@@ -60,23 +63,23 @@ Quand un indic effectue un service risqué (filer une cible, intimider un commer
 - **Cœur** : l'indic réussit avec brio, un jeton de confiance est rajouté au pot commun.
 - **Carreau** : l'indic réussit.
 - **Trèfle** : l'indic échoue.
-- **Pique** : l'indic échoue et a attiré l'attention des services de contre-espionnage. Une [[02-risques#Enquête de contre-espionnage|enquête de contre-espionnage]] est lancé à l'encontre de l'agent qui a commissionné l'indic.
-- **Joker** : l'indic échoue et est tué. Cela [[01-antenne#Diminuer l'antenne|diminue l'Antenne]]. Une [[02-risques#Enquête de contre-espionnage|enquête de contre-espionnage]] est lancé à l'encontre de l'agent qui a commissionné l'indic.
+- **Pique** : l'indic échoue et a attiré l'attention des services de contre-espionnage. Une [[06-contre-espionnage|enquête de contre-espionnage]] est lancée à l'encontre de l'agent qui a commissionné l'indic.
+- **Joker** : l'indic échoue et est tué. Cela [[02-antenne#Diminuer l'antenne|diminue l'Antenne]]. Une [[06-contre-espionnage|enquête de contre-espionnage]] est lancée à l'encontre de l'agent qui a commissionné l'indic.
 # Les neuf catégories de services
 
 Sur la fiche d'antenne, les services sont regroupés en **neuf catégories**, trois par vertu. Chaque catégorie correspond à une spécialité d'indic. Elle contient plusieurs emplacements, occupés soit par un indic recruté, soit par une ressource interne de l'antenne (l'atelier du QG, le médecin de l'ambassade...), soit par un fournisseur de service externe, légal, identifié par l'antenne. Une catégorie vide signifie que l'antenne n'a pas ce service : l'agent doit s'adresser à un indic non recruté, au tarif normal.
 
-| Vertu     | Catégorie      | Services principaux                       | Spécialité    |
-| --------- | -------------- | ----------------------------------------- | ------------- |
-| Secret    | Faux papiers   | Badges, passeports, dossiers falsifiés    | Faussaire     |
-| Secret    | Transport      | Déplacements, filature motorisée, évasion | Chauffeur     |
-| Secret    | Marché noir    | Matériel illégal, recel, passage de colis | Contrebandier |
-| Influence | Introductions  | Mises en relation, planques, alibis       | Intermédiaire |
-| Influence | Renseignement  | Informations ciblées, surveillance        | Informateur   |
-| Influence | Administration | Registres, dossiers, étouffer une affaire | Officiel      |
-| Violence  | Soins          | Soins, antidotes, certificats             | Médic         |
-| Violence  | Main-d'œuvre   | Filature, dissuasion, garde du corps      | Sbire         |
-| Violence  | Atelier        | Réparation, entretien, modifications      | Mécanicien    |
+| Vertu     | Catégorie              | Services principaux                       | Rôle          |
+| --------- | ---------------------- | ----------------------------------------- | ------------- |
+| Violence  | Soins                  | Soins, antidotes, certificats             | Médic         |
+| Violence  | Atelier                | Réparation, entretien, modifications      | Mécanicien    |
+| Violence  | Auxiliaires de Terrain | Filature, dissuasion, garde du corps      | Sbire         |
+| Influence | Renseignement          | Informations ciblées, surveillance        | Informateur   |
+| Influence | Administration         | Registres, dossiers, étouffer une affaire | Officiel      |
+| Influence | Connexions             | Mises en relation, planques, alibis       | Intermédiaire |
+| Secret    | Falsification          | Badges, passeports, dossiers falsifiés    | Faussaire     |
+| Secret    | Transport              | Déplacements, filature motorisée, évasion | Chauffeur     |
+| Secret    | Approvisionnement      | Matériel illégal, recel, passage de colis | Contrebandier |
 
 Dans les tableaux ci-dessous, la colonne _Risqué_ indique les services qui peuvent provoquer le tirage de fortune du [[#Service risqué]] et ajoutent +1 coût.
 
@@ -100,7 +103,6 @@ Il est possible de soigner un état grave ("très") ou extrême ("extrêmement")
 
 >[!example]
 Red Velvet convainc un urgentiste de soigner l'équipe en échange d'un poste à l'étranger. Il est recruté : la case *Soins* de la fiche d'antenne est remplie. Plus tard, il prescrit à Mentaliste, blessée, un arrêt de travail qui justifie son absence au ministère.
-
 
 ## Auxiliaire de Terrain
 
@@ -157,7 +159,7 @@ Sanglier achète une vieille 4L (coût 6). Un mécano lui compte un coût 4 pour
 - Indic : Informateur
 - Service externe : aucun
 
-L'informateur ne vend que ce qu'il peut savoir, en règle général ce qui a trait à ses [[01-caracteristiques#Cercles|cercles]]. Le coût d'une information dépend de deux choses : la **cible** de l'information, qui donne le coût de base, et son niveau de **confidentialité**, qui le modifie.
+L'informateur ne vend que ce qu'il peut savoir, en règle général ce qui a trait à ses [[02-caracteristiques#Cercles|cercles]]. Le coût d'une information dépend de deux choses : la **cible** de l'information, qui donne le coût de base, et son niveau de **confidentialité**, qui le modifie.
 ### Cible
 | Cible | Coût de base |
 | ----- | ------------ |
