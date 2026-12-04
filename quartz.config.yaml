@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: fr-FR
-  baseUrl: redactedtales-rpg.github.io/redactedtales-rpg
+  baseUrl: redactedtales-rpg.github.io/regles
   ignorePatterns:
     - private
     - templates
@@ -222,7 +222,7 @@ plugins:
       links:
         Licence et droits: /licence
         Contribuer: /contribuer
-        GitHub: https://github.com/bcourcol/RedactedTales
+        GitHub: https://github.com/redactedtales-rpg/regles
         Soutenir le projet: https://ko-fi.com/bastiencourcol
     layout:
       position: footer
