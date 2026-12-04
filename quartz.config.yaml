@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: fr-FR
-  baseUrl: redactedtales.github.io
+  baseUrl: redactedtales-rpg.github.io/redactedtales-rpg
   ignorePatterns:
     - private
     - templates
