@@ -5,7 +5,7 @@ tags:
 Cette section liste les différentes caractéristiques des personnages, que l'on retrouve sur leurs fiches. Les mécaniques qui n'ont pas leur propres sections sont également décrites ici.
 # Agent 
 
-Tout les caractéristiques d'un #agent sont consignées sur sa [[fiche-d'agent-v1.1.pdf|fiche]], que le joueur emporte d'une session à l'autre.
+Tout les caractéristiques d'un #agent sont consignées sur sa [[fiche-agent|fiche]], que le joueur emporte d'une session à l'autre.
 
 >[!tip]
 Pour construire un agent pas à pas, de l'idée de départ à la fiche remplie, voir l'annexe [[creation-agent|Créer un Agent]]. 
