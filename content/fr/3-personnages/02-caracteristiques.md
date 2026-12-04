@@ -1,13 +1,11 @@
 ---
 title: 3.2 Caractéristiques
 tags:
-  - agent
-  - narrator
 ---
 Cette section liste les différentes caractéristiques des personnages, que l'on retrouve sur leurs fiches. Les mécaniques qui n'ont pas leur propres sections sont également décrites ici.
-# Agent
+# Agent 
 
-Tout les caractéristiques d'un agent sont consignées sur sa [[fiche-d'agent-v1.1.pdf|fiche]], que le joueur emporte d'une session à l'autre.
+Tout les caractéristiques d'un #agent sont consignées sur sa [[fiche-d'agent-v1.1.pdf|fiche]], que le joueur emporte d'une session à l'autre.
 
 >[!tip]
 Pour construire un agent pas à pas, de l'idée de départ à la fiche remplie, voir l'annexe [[creation-agent|Créer un Agent]]. 
@@ -83,6 +81,8 @@ Entre deux aventures, la fiche évolue :
 
 # Espion
 
+#narrator 
+
 L’espion possède une fiche de personnage consultable par le Narrateur exclusivement. 
 
 | Élément           | Description                                                                    | Effet principal                                                          | Détail                                                                  |
@@ -102,7 +102,7 @@ L’espion possède une fiche de personnage consultable par le Narrateur exclusi
 >Le Narrateur est bien sûr libre de consigner tout autre élément pertinent dans la fiche d'un PNJ.
 
 >[!Note]
->Les agents peuvent inscrire les PNJ rencontrés sur la liste des [[02-antenne#Contacts|Contacts]] de la [[content/fr/5-annexes/fiche-antenne.pdf|Fiche d'Antenne]]. Cette liste ne contient que les informations suivantes (si les agents les ont identifiées) : 
+>Les agents peuvent inscrire les PNJ rencontrés sur la liste des [[02-antenne#Contacts|Contacts]] de la [[fiche-antenne|Fiche d'Antenne]]. Cette liste ne contient que les informations suivantes (si les agents les ont identifiées) : 
 >- Type de PNJ (espion ou indic)
 >- Nom ou nom de code
 >- Agence (pour les espions et indics déjà recrutés)
@@ -117,6 +117,8 @@ Les **cercles** sont une mécanique importante pour le Narrateur mais souvent in
 - leur centres d'intérêts
 Afin d'approcher une cible, il est généralement nécessaire d'infiltrer d'une manière ou d'une autre un de ses cercles.
 # Indic
+
+#narrator 
 
 Comme l'espion, l'indic possède une fiche de personnage consultable par le Narrateur exclusivement. 
 

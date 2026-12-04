@@ -3,7 +3,6 @@ title: 3.7 Leviers
 draft: false
 tags:
   - agent
-  - narrator
 ---
 # Règles communes
 

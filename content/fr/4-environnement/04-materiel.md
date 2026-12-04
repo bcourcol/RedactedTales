@@ -2,7 +2,6 @@
 title: 4.4 Matériel
 tags:
   - agent
-  - narrator
 ---
 Le matériel est souvent nécessaire au travail de l’agent. Il peut s’agir d’armes, ordinateurs, appareils photo, micros, explosifs, kit de crochetage, documents d’identité, etc… tout ce qui peut être utilisé pour réaliser une action. 
 # Matériel et risques

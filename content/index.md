@@ -11,6 +11,7 @@ Ce site propose les règles de ~~Redacted Tales~~ en [[licence|accès libre]]. L
 
 Les règles peuvent être parcourues chapitre par chapitre et section par section comme dans un livre classique. Rendez-vous dans la [[01-presentation|présentation]] du jeu pour démarrer la lecture, et servez-vous ensuite des boutons précédent/suivant en bas de page pour suivre l'ordre logique. 
 
+>[!tip]
 Les pages avec le tag #agent se concentrent sur les règles utiles pour les joueurs (Agents). Si vous comptez assurer le rôle de maître du jeu (Narrateur), vous trouverez beaucoup d'informations utiles dans les pages avec le tag #narrator.
 
 Alternativement, il est possible pour les joueurs de lire uniquement pages possédant le tag #quick-start pour se concentrer sur les informations principales et débuter une partie au plus vite. L'ordre de démarrage rapide conseillé est : 

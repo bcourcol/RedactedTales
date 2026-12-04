@@ -3,7 +3,7 @@ title: 4.1 Agence
 tags:
   - narrator
 ---
-CIA, KGB, DGSE, Mossad, MI5 : L'Agence est la structure qui emploie l'agent et qui lui donne ses missions, pour servir les intérêts du pays qu'elle représente... et surtout les siens. Plus qu'aux états eux-mêmes, elle s'oppose principalement aux autres agences.
+CIA, KGB, DGSE, Mossad, MI5 ou autre : L'Agence est la structure qui emploie l'agent et qui lui donne ses missions, pour servir les intérêts du pays qu'elle représente... et surtout les siens. Plus qu'aux états eux-mêmes, elle s'oppose principalement aux autres agences.
 # Agence et Antenne locale
 
 L'Agence est établi dans son pays d'origine, et pilote ses agents via le relais d'une [[02-antenne|antenne locale]]. En pratique, l'Agence principale et ses intérêts sont assez éloignés du quotidien des agents. Elle donne éventuellement l'objectif des agents en début d'aventure. Occasionnellement, elle peut servir de ressort scénaristique au Narrateur. 

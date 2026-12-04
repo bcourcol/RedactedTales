@@ -2,7 +2,6 @@
 title: 3.8 Etats
 tags:
   - agent
-  - narrator
 ---
 Un Etat est toute modification temporaire de l'agent qui peut impacter ses [[02-risques|risques]] (entre autres), de manière positive ou négative.
 

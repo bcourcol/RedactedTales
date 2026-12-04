@@ -2,7 +2,6 @@
 title: 3.4 Rôle
 tags:
   - agent
-  - narrator
 ---
 Le **rôle** d'un personnage est sa spécialité dans le monde de l'espionnage, le métier qu'il remplit à son agence ou dont il vend les services. Les rôles sont également rattachés aux trois vertus de l'espionnage, qui sont la Violence, l'Influence et le Secret. 
 

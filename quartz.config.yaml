@@ -151,7 +151,6 @@ plugins:
       priority: 50
     options:
       title: "Règles"
-      rootFolder: "fr" # Chemin ou slug du dossier à traiter comme racine
   - source: "@quartz-community/graph"
     enabled: true
     layout:
@@ -208,7 +207,6 @@ plugins:
       position: beforeBody
       priority: 5
       condition: not-index
-      rootName: "Home/fr"
   - source: "@quartz-community/comments"
     enabled: false
     options:
@@ -265,6 +263,18 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: github:boxi-os/quartz-multilanguage
+    enabled: false
+    order: 65 # after crawl-links (60), so link rewriting sees resolved links
+    options:
+      languages:
+        - { code: fr, label: French, native: Français, locale: fr-FR }
+        - { code: en, label: English, native: English, locale: en-US }
+      defaultLanguage: fr
+      rootRedirect: browser
+    layout:
+      position: header
+      group: toolbar
 layout:
   groups:
     toolbar:

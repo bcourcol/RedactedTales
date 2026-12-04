@@ -1,7 +1,6 @@
 ---
 title: 2.6 Contre-espionnage
 tags:
-  - agent
   - narrator
 ---
 Le contre-espionnage ennemi est une menace qui plane en permanence sur les agents. Le moindre écart, la moindre erreur, la moindre piste peut être exploitée par ces espions d'élite pour remonter jusqu'à l'identité des agents, et les intercepter et les neutraliser.  

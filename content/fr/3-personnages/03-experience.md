@@ -1,8 +1,6 @@
 ---
 title: 3.3 Expérience
 tags:
-  - agent
-  - narrator
 ---
 Les niveaux d'expérience traduisent l'ancienneté et l'aguerrissement des personnages. Ils sont au nombre de 6 : 
 1. **Civil** : Aucune formation d'espionnage
@@ -17,6 +15,8 @@ L'expérience est intimement liée aux [[01-vis|scores de VIS]].
 >[!note]
 Le niveau _Retraité_ est spécifique aux agents et un peu à part : il représente un agent qui a passé son apogée, avec moins de jetons mais beaucoup de séquelles. C'est une sorte de mode difficile pour un joueur voulant vivre une dernière aventure avec son personnage.
 # Agent
+
+#agent 
 
 L'expérience détermine le **nombre maximal de [[01-vis|jetons]]** qu'il peut détenir et son **nombre de [[06-traits#Faiblesse|faiblesses]]**.
 
@@ -44,6 +44,8 @@ Pour sa première aventure, **Red Velvet** est novice : 10 jetons maximum, qu'el
 >Quand un agent retraité termine une aventure, il ne peut plus être joué. Il est, réellement cette fois, retraité. Il est temps pour le joueur de se créer un nouvel agent.
 # Espion
 
+#narrator 
+
 L'expérience détermine le nombre total de points de VIS de l'espion :
 
 | Expérience    | VIS Total |
@@ -62,6 +64,8 @@ Une vertu peut être à zéro.
 La répartition est faite à la création du PNJ par le Narrateur, en cohérence avec son profil. Cela implique en particulier que la vertu principale du PNJ doit être celle de son rôle. Une vertu peut être à zéro. 
 # Indic
 
+#narrator 
+
 En plus de déterminer le score de VIS total (de la même manière que pour les espions, mais avec un point en moins), l'expérience d'un indic détermine également : 
 - le plafond de [[03-argent#Le Coût|coût]] des [[05-services|services]] qu'il peut rendre
 - le coût du [[02-caracteristiques#Recrutement|recrutement]] de l'indic
@@ -75,6 +79,8 @@ En plus de déterminer le score de VIS total (de la même manière que pour les 
 | Maître espion | 9         | 10                        | 5                  |
 
 # Silhouette
+
+#narrator 
 
 Une silhouette n'a pas d'expérience. 
 

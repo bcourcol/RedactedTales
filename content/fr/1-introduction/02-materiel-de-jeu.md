@@ -5,8 +5,8 @@ tags:
   - narrator
 ---
 Pour jouer à ~~Redacted Tales~~, vous aurez besoin au minimum : 
-- d'une [[content/fr/5-annexes/fiche-agent.pdf|fiche d'Agent]] par joueur, avec crayon et gomme
-- d'une [[content/fr/5-annexes/fiche-antenne.pdf|fiche d'Antenne]] commune à l'équipe
+- d'une [[fiche-agent|fiche d'Agent]] par joueur, avec crayon et gomme
+- d'une [[fiche-antenne|fiche d'Antenne]] commune à l'équipe
 - d'un jeu de 54 cartes (52 + 2 jokers)
 - de 4 types de jetons différents, par exemple jetons de poker. Prévoir une dizaine de jetons par type par joueur.
 

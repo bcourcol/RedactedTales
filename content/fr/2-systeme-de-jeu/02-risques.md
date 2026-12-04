@@ -2,7 +2,6 @@
 title: 2.2 Risques
 tags:
   - agent
-  - narrator
 ---
 Le *risque* est le deuxième pilier des règles de ~~Redacted Tales~~. Il s'agit d'une action d'espionnage : 
 - à l'issue incertaine 

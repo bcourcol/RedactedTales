@@ -2,8 +2,6 @@
 title: 3.1 Catégories
 tags:
   - quick-start
-  - agent
-  - narrator
 ---
 # Catégories de personnages
 
@@ -28,4 +26,5 @@ Il existe deux grandes catégories de personnages :
 
 De manière générale, en baissant de rangée dans le tableau plus haut (d'Agent jusqu'à Silhouette), les règles régissant les personnages deviennent de plus en plus simples. En particulier, une Silhouette ne possède que très peu de règles, et ne dispose même pas de nom. 
 
-Ainsi, la plupart des sections de ce chapitre seront divisées en parties traitant des différentes catégories.
+>[!tip]
+Ainsi, la plupart des sections de ce chapitre seront divisées en parties traitant des différentes catégories. Les paragraphes sur les agents sont indispensables à la compréhension des règles de base et sont rattachées au tag #agent. Les parties sur les PNJ sont souvent plus à destination du Narrateur et peuvent être rattachées au tag #narrator. Les pages avec un tag général en haut de page s'appliquent à l'ensemble des parties.

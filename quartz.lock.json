@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "quartz-multilanguage": {
+      "source": "github:boxi-os/quartz-multilanguage",
+      "resolved": "https://github.com/boxi-os/quartz-multilanguage.git",
+      "commit": "eb1b232146afb6a993b4bdb36801ddefaf67d959",
+      "installedAt": "2026-12-03T23:07:05.444Z"
+    }
+  }
+}

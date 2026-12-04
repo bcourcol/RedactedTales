@@ -2,7 +2,6 @@
 title: 2.1 VIS
 tags:
   - agent
-  - narrator
 ---
 Le *VIS*, Violence-Influence-Secret, est le pilier du système de jeu de ~~Redacted Tales~~. Violence, Influence et Secret sont les trois vertus cardinales du monde de l'espionnage. Toutes les actions entreprises par les agents, comme les PNJ (personnages non joueur), peuvent se rapporter à au moins une de ces vertus.
 

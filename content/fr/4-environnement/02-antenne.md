@@ -2,7 +2,6 @@
 title: 4.2 Antenne
 tags:
   - agent
-  - narrator
 ---
 L'Antenne est un rouage essentiel de ~~Redacted Tales~~ et dispose de sa propre fiche. Il s'agit de la branche locale de l'[[01-agence|Agence]] qui emploie les personnages, qu'ils contribuent à développer collectivement. 
 # Quartier Général

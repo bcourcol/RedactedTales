@@ -2,7 +2,6 @@
 title: 2.4 Combat
 tags:
   - agent
-  - narrator
 ---
 Dans ~~Redacted Tales~~, les combats sont généralement courts et violents, commençant aussi vite qu'ils se concluent. 
 # Initiative
