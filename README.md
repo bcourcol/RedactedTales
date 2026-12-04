@@ -5,7 +5,7 @@
 
 **~~Redacted Tales~~** est un jeu de rôle sur table d'espionnage se déroulant pendant la guerre froide. L'ambiance lorgne plus vers John le Carré que vers Ian Fleming : un monde fait d'intrigues, de couvertures fragiles et de compromis, où les coups de feu sont rares.
 
-Ce dépôt contient le **livre de règles**, publié sous forme de site web : **https://redactedtales-rpg.github.io**
+Ce dépôt contient le **livre de règles**, publié sous forme de site web : **https://redactedtales-rpg.github.io/regles**
 
 ## Le jeu en bref
 
