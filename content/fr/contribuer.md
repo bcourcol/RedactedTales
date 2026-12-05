@@ -3,11 +3,11 @@ title: Contribuer
 ---
 # Contribuer
 
-Les corrections, traductions et propositions sont les bienvenues et se font via le [dépôt github]( https://github.com/bcourcol/RedactedTales). Pour garder le projet clair juridiquement, merci de lire ce qui suit avant de contribuer.
+Les corrections, traductions et propositions sont les bienvenues et se font via le [dépôt github](https://github.com/redactedtales-rpg/regles). Pour garder le projet clair juridiquement, merci de lire ce qui suit avant de contribuer.
 ## Comment contribuer
 
-- Signalez une erreur ou une idée via les *issues* du dépôt : https://github.com/bcourcol/RedactedTales/issues.
-- Proposez une modification via une *pull request* : https://github.com/bcourcol/RedactedTales/pulls.
+- Signalez une erreur ou une idée via les *issues* du dépôt : https://github.com/redactedtales-rpg/regles/issues.
+- Proposez une modification via une *pull request* : https://github.com/redactedtales-rpg/regles/pulls.
 - Pour une traduction, ouvrez d'abord une *issue* afin d'éviter les doublons.
 
 ## Ce que vous acceptez en contribuant

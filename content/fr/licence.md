@@ -20,7 +20,7 @@ Texte juridique complet : [creativecommons.org/licenses/by-nc-sa/4.0/legalcode.f
 - **Pas d'utilisation commerciale** : vous ne pouvez pas utiliser ce contenu à des fins principalement commerciales (vente, publication payante, contenu monétisé).
 - **Partage dans les mêmes conditions** : si vous modifiez ou adaptez ce contenu, vous devez diffuser votre version sous la même licence (CC BY-NC-SA 4.0).
 
-Pour un usage commercial (publication payante, édition, traduction vendue…), contactez l'auteur : bastien.courcol@proton.me. Une autorisation séparée peut être accordée au cas par cas.
+Pour un usage commercial (publication payante, édition, traduction vendue…), contactez l'auteur : redactedtales@proton.me. Une autorisation séparée peut être accordée au cas par cas.
 
 ## Ce qui n'est pas couvert par cette licence
 
@@ -39,4 +39,4 @@ Vous souhaitez corriger, traduire ou améliorer ce contenu ? Voir [[contribuer]]
 
 ## Contact
 
-bastien.courcol@proton.me
+redactedtales@proton.me
